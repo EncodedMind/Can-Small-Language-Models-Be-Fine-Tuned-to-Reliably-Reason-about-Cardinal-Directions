@@ -1,0 +1,1714 @@
+[
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: E is directly north east of O. E is sitting at the upper left position to C.\nQuestion: What is the relation of the agent O to the agent E?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is on the left and S is on the right. X is directly north west of O.\nQuestion: What is the relation of the agent X to the agent O?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: E is directly south west of V.\nQuestion: What is the relation of the agent E to the agent V?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: U is directly south west of E.\nQuestion: What is the relation of the agent U to the agent E?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: The object L is lower and slightly to the right of the object S. K is south east of L.\nQuestion: What is the relation of the agent L to the agent S?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: O is north west of N. J is sitting at the lower left position to O.\nQuestion: What is the relation of the agent J to the agent O?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Y is directly north east of B.\nQuestion: What is the relation of the agent B to the agent Y?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Y is below N at 4 o'clock. Y is directly north west of V.\nQuestion: What is the relation of the agent N to the agent Y?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: F is to the right and above Y at an angle of about 45 degrees. F is south east of I.\nQuestion: What is the relation of the agent Y to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: U is sitting at the upper right position to F. E is north east of U.\nQuestion: What is the relation of the agent U to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: I is south west of F.\nQuestion: What is the relation of the agent I to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: T is directly south east of F. F is upper left of O.\nQuestion: What is the relation of the agent O to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: W and A are parallel, and W is to the right of A. O is north west of W.\nQuestion: What is the relation of the agent A to the agent W?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: N presents upper right to K. N is south east of O.\nQuestion: What is the relation of the agent O to the agent K?"
+      },
+      {
+        "role": "assistant",
+        "content": "north"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: H is directly north east of W. H and Y are both there with the object H above the object Y.\nQuestion: What is the relation of the agent Y to the agent H?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: P is directly south west of E. E is positioned right to N.\nQuestion: What is the relation of the agent N to the agent E?"
+      },
+      {
+        "role": "assistant",
+        "content": "west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Z is upper right to J. X is directly north west of J.\nQuestion: What is the relation of the agent Z to the agent J?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Y is north east of N. F is on the right side and top of N.\nQuestion: What is the relation of the agent N to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C is south east of F. I is diagonally below F to the right at a 45 degree angle.\nQuestion: What is the relation of the agent I to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Z is positioned left to J. Y is south west of J.\nQuestion: What is the relation of the agent Y to the agent Z?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C is at a 45 degree angle to S, in the upper righthand corner. Z is directly south west of S.\nQuestion: What is the relation of the agent Z to the agent S?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: I is directly south east of M. The objects I and S are over there. The object I is lower and slightly to the left of the object S.\nQuestion: What is the relation of the agent I to the agent S?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C is diagonally below Z to the right at a 45 degree angle. C is directly north east of I.\nQuestion: What is the relation of the agent I to the agent Z?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: P is north west of N. X is to the bottom right of N.\nQuestion: What is the relation of the agent P to the agent N?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: K is to the right of E and is on the same horizontal plane. W is directly north east of E.\nQuestion: What is the relation of the agent K to the agent W?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: O is on the top side to X. O is directly north west of B.\nQuestion: What is the relation of the agent B to the agent X?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: J is south east of U.\nQuestion: What is the relation of the agent J to the agent U?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: J is directly south east of Z.\nQuestion: What is the relation of the agent Z to the agent J?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: L is directly north west of X. L is placed on the top of C.\nQuestion: What is the relation of the agent L to the agent C?"
+      },
+      {
+        "role": "assistant",
+        "content": "north"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: N is directly north west of A.\nQuestion: What is the relation of the agent A to the agent N?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: D is placed on the top of R. C is directly north east of D.\nQuestion: What is the relation of the agent C to the agent D?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: L is north west of J.\nQuestion: What is the relation of the agent J to the agent L?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is directly north east of M. A is over there and X is directly below it.\nQuestion: What is the relation of the agent X to the agent M?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: W is slightly off center to the top left and N is slightly off center to the bottom right. W is north east of M.\nQuestion: What is the relation of the agent N to the agent M?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: N is directly south east of F. F and D are parallel, and F on the left of D.\nQuestion: What is the relation of the agent N to the agent D?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: T is south west of D. O is at a 45 degree angle to D, in the lower righthand corner.\nQuestion: What is the relation of the agent O to the agent D?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is north east of J.\nQuestion: What is the relation of the agent J to the agent X?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: M is on the right and L is on the left. I is directly north west of M.\nQuestion: What is the relation of the agent L to the agent I?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: G is directly south east of P. I is diagonally below G to the right at a 45 degree angle.\nQuestion: What is the relation of the agent G to the agent I?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: R is south east of E. E is to the bottom-left of K.\nQuestion: What is the relation of the agent R to the agent E?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: L is south west of T. C is at the 12 o'clock position relative to L.\nQuestion: What is the relation of the agent T to the agent C?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C and U are both there with the object C is to the right of object U. U is directly north west of F.\nQuestion: What is the relation of the agent F to the agent U?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Q is north west of B. Q is over D.\nQuestion: What is the relation of the agent D to the agent B?"
+      },
+      {
+        "role": "assistant",
+        "content": "west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: V is positioned in the top left corner of F. J is south west of F.\nQuestion: What is the relation of the agent F to the agent V?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: T is south east of M. M and Q are parallel, and M on the left of Q.\nQuestion: What is the relation of the agent M to the agent T?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Z is directly north east of A.\nQuestion: What is the relation of the agent A to the agent Z?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: A is directly south east of X. The object V and X are there. The object X is above and slightly to the left of the object V.\nQuestion: What is the relation of the agent V to the agent X?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: D is upper right to N. M is directly south west of N.\nQuestion: What is the relation of the agent D to the agent M?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: N is north east of P.\nQuestion: What is the relation of the agent P to the agent N?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: I is directly north east of U. Q is at the 3 o'clock position relative to U.\nQuestion: What is the relation of the agent U to the agent I?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: G is south west of F.\nQuestion: What is the relation of the agent G to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: A is south west of Z.\nQuestion: What is the relation of the agent A to the agent Z?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: L is directly north east of Q.\nQuestion: What is the relation of the agent L to the agent Q?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: R presents over T. G is directly south east of T.\nQuestion: What is the relation of the agent T to the agent R?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: A is north east of E. E is diagonally above F to the left at a 45 degree angle.\nQuestion: What is the relation of the agent F to the agent A?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: D and T are parallel, and D is over T. T is directly north west of L.\nQuestion: What is the relation of the agent T to the agent L?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: K is north west of J.\nQuestion: What is the relation of the agent K to the agent J?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: W is directly north east of R. R presents left to H.\nQuestion: What is the relation of the agent H to the agent R?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C is south west of R.\nQuestion: What is the relation of the agent R to the agent C?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is positioned above T and to the left. T is south west of J.\nQuestion: What is the relation of the agent J to the agent X?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: G is sitting at the upper right position to R. V is south east of R.\nQuestion: What is the relation of the agent G to the agent R?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: B is placed in the left direction of Z. B is directly north east of X.\nQuestion: What is the relation of the agent B to the agent X?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: N is south east of F.\nQuestion: What is the relation of the agent F to the agent N?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Q is directly north west of H.\nQuestion: What is the relation of the agent H to the agent Q?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: E is above Q at 10 o'clock. E is directly north east of R.\nQuestion: What is the relation of the agent E to the agent R?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: V is directly south west of C. N is at C\u2019s 9 o'clock.\nQuestion: What is the relation of the agent N to the agent C?"
+      },
+      {
+        "role": "assistant",
+        "content": "west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: B is north east of Q. H is sitting at the lower left position to B.\nQuestion: What is the relation of the agent H to the agent B?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: F is at a 45 degree angle to Z, in the upper righthand corner. F is north west of S.\nQuestion: What is the relation of the agent F to the agent S?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: O is to the left of T and is on the same horizontal plane. N is directly south east of O.\nQuestion: What is the relation of the agent O to the agent T?"
+      },
+      {
+        "role": "assistant",
+        "content": "west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: B is south east of I.\nQuestion: What is the relation of the agent B to the agent I?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is north west of V. X is placed at the upper right of G.\nQuestion: What is the relation of the agent X to the agent G?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: E is to the right of U horizontally. U is south east of D.\nQuestion: What is the relation of the agent U to the agent E?"
+      },
+      {
+        "role": "assistant",
+        "content": "west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: S is directly south west of Q. U is to the right of S horizontally.\nQuestion: What is the relation of the agent S to the agent U?"
+      },
+      {
+        "role": "assistant",
+        "content": "west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: M is directly north east of Z.\nQuestion: What is the relation of the agent M to the agent Z?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C is south west of U.\nQuestion: What is the relation of the agent C to the agent U?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: T is south east of S. Object S is below object G and to the left of it, too.\nQuestion: What is the relation of the agent S to the agent T?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: W is north east of J. U is at a 45 degree angle to J, in the lower lefthand corner.\nQuestion: What is the relation of the agent J to the agent W?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: F is directly north west of N. C is at the 9 o'clock position relative to N.\nQuestion: What is the relation of the agent F to the agent C?"
+      },
+      {
+        "role": "assistant",
+        "content": "north"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Z presents over E. F is directly south west of Z.\nQuestion: What is the relation of the agent E to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C is south east of M. M is positioned right to S.\nQuestion: What is the relation of the agent S to the agent C?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: I is north east of T. I and D are side by side with I to the left and D to the right.\nQuestion: What is the relation of the agent I to the agent D?"
+      },
+      {
+        "role": "assistant",
+        "content": "west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: B is directly north east of M.\nQuestion: What is the relation of the agent B to the agent M?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: The object V is upper and slightly to the right of the object F. F is north east of W.\nQuestion: What is the relation of the agent F to the agent V?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is directly south east of C. G is on the right side and below X.\nQuestion: What is the relation of the agent C to the agent G?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: A is north east of E. N presents lower right to E.\nQuestion: What is the relation of the agent N to the agent E?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: S and V are parallel, and S on the left of V. S is north west of R.\nQuestion: What is the relation of the agent V to the agent R?"
+      },
+      {
+        "role": "assistant",
+        "content": "north"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Z is directly north west of Y.\nQuestion: What is the relation of the agent Y to the agent Z?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: O is south west of A.\nQuestion: What is the relation of the agent A to the agent O?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: V is on the right side and below J. Z is directly north east of V.\nQuestion: What is the relation of the agent J to the agent V?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: J is north east of U. Y is over there and U is at the bottom of it.\nQuestion: What is the relation of the agent J to the agent U?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: P is south west of I.\nQuestion: What is the relation of the agent I to the agent P?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: G is south west of H. The object G is upper and slightly to the left of the object E.\nQuestion: What is the relation of the agent E to the agent H?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: J is south east of R. R is diagonally below M to the left at a 45 degree angle.\nQuestion: What is the relation of the agent M to the agent J?"
+      },
+      {
+        "role": "assistant",
+        "content": "north"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: W is directly south east of D.\nQuestion: What is the relation of the agent D to the agent W?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: M is sitting at the 12:00 position to E. V is directly south east of E.\nQuestion: What is the relation of the agent E to the agent M?"
+      },
+      {
+        "role": "assistant",
+        "content": "south"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: A is directly north east of O. N is directly above A.\nQuestion: What is the relation of the agent N to the agent O?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is north west of D. B is sitting in the right direction of D.\nQuestion: What is the relation of the agent B to the agent D?"
+      },
+      {
+        "role": "assistant",
+        "content": "east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: X is directly south east of A.\nQuestion: What is the relation of the agent X to the agent A?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: C is directly south west of Z. Z is above E.\nQuestion: What is the relation of the agent C to the agent Z?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: R is south east of I.\nQuestion: What is the relation of the agent R to the agent I?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: U is directly south east of F.\nQuestion: What is the relation of the agent U to the agent F?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: R is north east of L. R is sitting at the lower right position to E.\nQuestion: What is the relation of the agent L to the agent R?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: B is placed at the lower left of D. D is south east of Z.\nQuestion: What is the relation of the agent Z to the agent B?"
+      },
+      {
+        "role": "assistant",
+        "content": "north"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: U and Z are horizontal and U is to the left of Z. L is directly north east of Z.\nQuestion: What is the relation of the agent Z to the agent L?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: E is south east of H.\nQuestion: What is the relation of the agent E to the agent H?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: Q is south west of K.\nQuestion: What is the relation of the agent K to the agent Q?"
+      },
+      {
+        "role": "assistant",
+        "content": "north-east"
+      }
+    ]
+  },
+  {
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are a helpful assistant. I will give you a question about directions. The answer is either north, south, east, west, north-east, north-west, south-east or south-west. Please only reply with the answer. No yapping."
+      },
+      {
+        "role": "user",
+        "content": "Context: V presents upper right to I. V is directly south east of P.\nQuestion: What is the relation of the agent I to the agent V?"
+      },
+      {
+        "role": "assistant",
+        "content": "south-west"
+      }
+    ]
+  }
+]

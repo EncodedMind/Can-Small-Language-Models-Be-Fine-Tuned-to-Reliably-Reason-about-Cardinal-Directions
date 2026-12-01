@@ -1,0 +1,22 @@
+task: stepgame
+dataset_path: ZhengyanShi/StepGame
+output_type: multiple_choice
+training_split: train
+validation_split: valid
+test_split: test
+doc_to_text: "{% for sentence in story %}{{ sentence }} {% endfor %}\nQuestion: {{ question }}\nAnswer:"
+doc_to_choice:
+  - left
+  - right
+  - above
+  - below
+  - upper-left
+  - upper-right
+  - lower-left
+  - lower-right
+  - overlap
+doc_to_target: "{{ label }}"
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true

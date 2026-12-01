@@ -1,0 +1,12 @@
+{
+    "experiment": "MVD_Same_Standard_Prompted",
+    "total_questions": 5760,
+    "correct": 4495,
+    "accuracy_percent": 78.03819444444444,
+    "t1_total": 960,
+    "t1_correct": 960,
+    "t1_accuracy_percent": 100.0,
+    "t5_total": 960,
+    "t5_correct": 960,
+    "t5_accuracy_percent": 100.0
+}

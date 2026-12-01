@@ -1,0 +1,7 @@
+{
+  "experiment_id": "11",
+  "model_path": "../models/gemma-11",
+  "num_eval_examples": 1440,
+  "num_correct": 480,
+  "accuracy_percent": 33.33333333333333
+}

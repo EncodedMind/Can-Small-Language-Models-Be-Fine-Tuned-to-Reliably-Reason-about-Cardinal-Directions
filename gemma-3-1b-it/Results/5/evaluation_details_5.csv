@@ -1,0 +1,721 @@
+question,model_prediction,ground_truth,correct
+I am running east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am walking east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am cycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am driving east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am jogging east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am riding east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am perambulating east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am hiking east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am unicycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am racing east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are running east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are walking east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are cycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are driving east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are jogging east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are riding east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are perambulating east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are hiking east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are unicycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+You are racing east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is running east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is walking east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is cycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is driving east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is jogging east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is riding east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is perambulating east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is hiking east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is unicycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+He is racing east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is running east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is walking east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is cycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is driving east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is jogging east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is riding east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is perambulating east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is hiking east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is unicycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+She is racing east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are running east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are walking east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are cycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are driving east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are jogging east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are riding east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are perambulating east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are hiking east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are unicycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+We are racing east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are running east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are walking east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are cycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are driving east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are jogging east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are riding east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are perambulating east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are hiking east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are unicycling east along the north shore of the lake. In which direction is the lake?,south,south,True
+They are racing east along the north shore of the lake. In which direction is the lake?,south,south,True
+I am running west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am walking west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am cycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am driving west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am jogging west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am riding west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am perambulating west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am hiking west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am unicycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+I am racing west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are running west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are walking west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are cycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are driving west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are jogging west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are riding west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are perambulating west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are hiking west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are unicycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+You are racing west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is running west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is walking west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is cycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is driving west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is jogging west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is riding west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is perambulating west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is hiking west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is unicycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+He is racing west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is running west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is walking west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is cycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is driving west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is jogging west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is riding west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is perambulating west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is hiking west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is unicycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+She is racing west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are running west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are walking west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are cycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are driving west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are jogging west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are riding west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are perambulating west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are hiking west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are unicycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+We are racing west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are running west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are walking west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are cycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are driving west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are jogging west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are riding west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are perambulating west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are hiking west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are unicycling west along the north shore of the lake. In which direction is the lake?,south,south,True
+They are racing west along the north shore of the lake. In which direction is the lake?,south,south,True
+"I am running east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am walking east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am cycling east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am driving east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am jogging east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am riding east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am perambulating east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am hiking east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am unicycling east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am racing east along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"You are running east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are walking east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are cycling east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are driving east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are jogging east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are riding east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are perambulating east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are hiking east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are unicycling east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are racing east along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"He is running east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is walking east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is cycling east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is driving east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is jogging east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is riding east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is perambulating east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is hiking east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is unicycling east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is racing east along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"She is running east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is walking east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is cycling east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is driving east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is jogging east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is riding east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is perambulating east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is hiking east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is unicycling east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is racing east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"We are running east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are walking east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are cycling east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are driving east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are jogging east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are riding east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are perambulating east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are hiking east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are unicycling east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are racing east along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"They are running east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are walking east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are cycling east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are driving east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are jogging east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are riding east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are perambulating east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are hiking east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are unicycling east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are racing east along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"I am running west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am walking west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am cycling west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am driving west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am jogging west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am riding west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am perambulating west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am hiking west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am unicycling west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"I am racing west along the north shore of a lake and then turn around to head back in the direction I came from, in which direction is the lake?",south,south,True
+"You are running west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are walking west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are cycling west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are driving west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are jogging west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are riding west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are perambulating west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are hiking west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are unicycling west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"You are racing west along the north shore of a lake and then turn around to head back in the direction you came from, in which direction is the lake?",south,south,True
+"He is running west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is walking west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is cycling west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is driving west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is jogging west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is riding west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is perambulating west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is hiking west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is unicycling west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"He is racing west along the north shore of a lake and then turns around to head back in the direction he came from, in which direction is the lake?",south,south,True
+"She is running west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is walking west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is cycling west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is driving west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is jogging west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is riding west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is perambulating west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is hiking west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is unicycling west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"She is racing west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,True
+"We are running west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are walking west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are cycling west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are driving west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are jogging west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are riding west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are perambulating west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are hiking west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are unicycling west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"We are racing west along the north shore of a lake and then turn around to head back in the direction we came from, in which direction is the lake?",south,south,True
+"They are running west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are walking west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are cycling west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are driving west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are jogging west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are riding west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are perambulating west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are hiking west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are unicycling west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"They are racing west along the north shore of a lake and then turn around to head back in the direction they came from, in which direction is the lake?",south,south,True
+"I am running east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am walking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am cycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am driving east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am jogging east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am riding east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am perambulating east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am hiking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am unicycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am racing east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are running east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are walking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are cycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"You are driving east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are jogging east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are riding east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are perambulating east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are hiking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are unicycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"You are racing east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is running east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is walking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is cycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"He is driving east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is jogging east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is riding east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is perambulating east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is hiking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is unicycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"He is racing east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is running east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is walking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is cycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"She is driving east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is jogging east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is riding east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is perambulating east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is hiking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is unicycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"She is racing east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are running east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are walking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are cycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are driving east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are jogging east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are riding east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are perambulating east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are hiking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are unicycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are racing east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are running east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are walking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are cycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"They are driving east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are jogging east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are riding east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are perambulating east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are hiking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are unicycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"They are racing east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am running west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am walking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am cycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am driving west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am jogging west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am riding west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am perambulating west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am hiking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"I am unicycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"I am racing west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"You are running west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"You are walking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are cycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"You are driving west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are jogging west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are riding west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are perambulating west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"You are hiking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"You are unicycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"You are racing west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is running west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"He is walking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is cycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"He is driving west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is jogging west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is riding west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is perambulating west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"He is hiking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"He is unicycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"He is racing west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is running west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"She is walking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is cycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"She is driving west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is jogging west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"She is riding west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is perambulating west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"She is hiking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"She is unicycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"She is racing west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are running west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are walking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are cycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are driving west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are jogging west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are riding west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are perambulating west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are hiking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"We are unicycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"We are racing west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are running west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"They are walking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are cycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"They are driving west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are jogging west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are riding west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are perambulating west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"They are hiking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,True
+"They are unicycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+"They are racing west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,south,False
+I am running east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am walking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am cycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am driving east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am jogging east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am riding east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am perambulating east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am hiking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am unicycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am racing east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are running east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are walking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are cycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are driving east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are jogging east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are riding east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are perambulating east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are hiking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are unicycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+You are racing east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is running east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is walking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is cycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is driving east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is jogging east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is riding east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is perambulating east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is hiking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is unicycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+He is racing east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is running east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is walking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is cycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is driving east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is jogging east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is riding east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is perambulating east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is hiking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is unicycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+She is racing east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are running east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are walking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are cycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are driving east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are jogging east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are riding east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are perambulating east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are hiking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are unicycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+We are racing east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are running east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are walking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are cycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are driving east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are jogging east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are riding east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are perambulating east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are hiking east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are unicycling east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+They are racing east along the north side of a road which runs east to west. In which direction is the road?,south,south,True
+I am running west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am walking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am cycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am driving west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am jogging west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am riding west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am perambulating west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am hiking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am unicycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am racing west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are running west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are walking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are cycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are driving west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are jogging west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are riding west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are perambulating west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are hiking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are unicycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+You are racing west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is running west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is walking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is cycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is driving west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is jogging west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is riding west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is perambulating west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is hiking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is unicycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+He is racing west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is running west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is walking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is cycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is driving west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is jogging west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is riding west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is perambulating west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is hiking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is unicycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+She is racing west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are running west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are walking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are cycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are driving west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are jogging west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are riding west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are perambulating west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are hiking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are unicycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+We are racing west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are running west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are walking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are cycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are driving west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are jogging west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are riding west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are perambulating west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are hiking west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are unicycling west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+They are racing west along the north side of a road which runs west to east. In which direction is the road?,south,south,True
+I am running west along the south shore of the island. In which direction is the sea?,south,south,True
+I am walking west along the south shore of the island. In which direction is the sea?,south,south,True
+I am cycling west along the south shore of the island. In which direction is the sea?,south,south,True
+I am driving west along the south shore of the island. In which direction is the sea?,south,south,True
+I am jogging west along the south shore of the island. In which direction is the sea?,south,south,True
+I am riding west along the south shore of the island. In which direction is the sea?,south,south,True
+I am perambulating west along the south shore of the island. In which direction is the sea?,south,south,True
+I am hiking west along the south shore of the island. In which direction is the sea?,south,south,True
+I am unicycling west along the south shore of the island. In which direction is the sea?,south,south,True
+I am racing west along the south shore of the island. In which direction is the sea?,south,south,True
+You are running west along the south shore of the island. In which direction is the sea?,south,south,True
+You are walking west along the south shore of the island. In which direction is the sea?,south,south,True
+You are cycling west along the south shore of the island. In which direction is the sea?,south,south,True
+You are driving west along the south shore of the island. In which direction is the sea?,south,south,True
+You are jogging west along the south shore of the island. In which direction is the sea?,south,south,True
+You are riding west along the south shore of the island. In which direction is the sea?,south,south,True
+You are perambulating west along the south shore of the island. In which direction is the sea?,south,south,True
+You are hiking west along the south shore of the island. In which direction is the sea?,south,south,True
+You are unicycling west along the south shore of the island. In which direction is the sea?,south,south,True
+You are racing west along the south shore of the island. In which direction is the sea?,south,south,True
+He is running west along the south shore of the island. In which direction is the sea?,south,south,True
+He is walking west along the south shore of the island. In which direction is the sea?,south,south,True
+He is cycling west along the south shore of the island. In which direction is the sea?,south,south,True
+He is driving west along the south shore of the island. In which direction is the sea?,south,south,True
+He is jogging west along the south shore of the island. In which direction is the sea?,south,south,True
+He is riding west along the south shore of the island. In which direction is the sea?,south,south,True
+He is perambulating west along the south shore of the island. In which direction is the sea?,south,south,True
+He is hiking west along the south shore of the island. In which direction is the sea?,south,south,True
+He is unicycling west along the south shore of the island. In which direction is the sea?,south,south,True
+He is racing west along the south shore of the island. In which direction is the sea?,south,south,True
+She is running west along the south shore of the island. In which direction is the sea?,south,south,True
+She is walking west along the south shore of the island. In which direction is the sea?,south,south,True
+She is cycling west along the south shore of the island. In which direction is the sea?,south,south,True
+She is driving west along the south shore of the island. In which direction is the sea?,south,south,True
+She is jogging west along the south shore of the island. In which direction is the sea?,south,south,True
+She is riding west along the south shore of the island. In which direction is the sea?,south,south,True
+She is perambulating west along the south shore of the island. In which direction is the sea?,south,south,True
+She is hiking west along the south shore of the island. In which direction is the sea?,south,south,True
+She is unicycling west along the south shore of the island. In which direction is the sea?,south,south,True
+She is racing west along the south shore of the island. In which direction is the sea?,south,south,True
+We are running west along the south shore of the island. In which direction is the sea?,south,south,True
+We are walking west along the south shore of the island. In which direction is the sea?,south,south,True
+We are cycling west along the south shore of the island. In which direction is the sea?,south,south,True
+We are driving west along the south shore of the island. In which direction is the sea?,south,south,True
+We are jogging west along the south shore of the island. In which direction is the sea?,south,south,True
+We are riding west along the south shore of the island. In which direction is the sea?,south,south,True
+We are perambulating west along the south shore of the island. In which direction is the sea?,south,south,True
+We are hiking west along the south shore of the island. In which direction is the sea?,south,south,True
+We are unicycling west along the south shore of the island. In which direction is the sea?,south,south,True
+We are racing west along the south shore of the island. In which direction is the sea?,south,south,True
+They are running west along the south shore of the island. In which direction is the sea?,south,south,True
+They are walking west along the south shore of the island. In which direction is the sea?,south,south,True
+They are cycling west along the south shore of the island. In which direction is the sea?,south,south,True
+They are driving west along the south shore of the island. In which direction is the sea?,south,south,True
+They are jogging west along the south shore of the island. In which direction is the sea?,south,south,True
+They are riding west along the south shore of the island. In which direction is the sea?,south,south,True
+They are perambulating west along the south shore of the island. In which direction is the sea?,south,south,True
+They are hiking west along the south shore of the island. In which direction is the sea?,south,south,True
+They are unicycling west along the south shore of the island. In which direction is the sea?,south,south,True
+They are racing west along the south shore of the island. In which direction is the sea?,south,south,True
+I am running east along the south shore of the island. In which direction is the sea?,south,south,True
+I am walking east along the south shore of the island. In which direction is the sea?,south,south,True
+I am cycling east along the south shore of the island. In which direction is the sea?,south,south,True
+I am driving east along the south shore of the island. In which direction is the sea?,south,south,True
+I am jogging east along the south shore of the island. In which direction is the sea?,south,south,True
+I am riding east along the south shore of the island. In which direction is the sea?,south,south,True
+I am perambulating east along the south shore of the island. In which direction is the sea?,south,south,True
+I am hiking east along the south shore of the island. In which direction is the sea?,south,south,True
+I am unicycling east along the south shore of the island. In which direction is the sea?,south,south,True
+I am racing east along the south shore of the island. In which direction is the sea?,south,south,True
+You are running east along the south shore of the island. In which direction is the sea?,south,south,True
+You are walking east along the south shore of the island. In which direction is the sea?,south,south,True
+You are cycling east along the south shore of the island. In which direction is the sea?,south,south,True
+You are driving east along the south shore of the island. In which direction is the sea?,south,south,True
+You are jogging east along the south shore of the island. In which direction is the sea?,south,south,True
+You are riding east along the south shore of the island. In which direction is the sea?,south,south,True
+You are perambulating east along the south shore of the island. In which direction is the sea?,south,south,True
+You are hiking east along the south shore of the island. In which direction is the sea?,south,south,True
+You are unicycling east along the south shore of the island. In which direction is the sea?,south,south,True
+You are racing east along the south shore of the island. In which direction is the sea?,south,south,True
+He is running east along the south shore of the island. In which direction is the sea?,south,south,True
+He is walking east along the south shore of the island. In which direction is the sea?,south,south,True
+He is cycling east along the south shore of the island. In which direction is the sea?,south,south,True
+He is driving east along the south shore of the island. In which direction is the sea?,south,south,True
+He is jogging east along the south shore of the island. In which direction is the sea?,south,south,True
+He is riding east along the south shore of the island. In which direction is the sea?,south,south,True
+He is perambulating east along the south shore of the island. In which direction is the sea?,south,south,True
+He is hiking east along the south shore of the island. In which direction is the sea?,south,south,True
+He is unicycling east along the south shore of the island. In which direction is the sea?,south,south,True
+He is racing east along the south shore of the island. In which direction is the sea?,south,south,True
+She is running east along the south shore of the island. In which direction is the sea?,south,south,True
+She is walking east along the south shore of the island. In which direction is the sea?,south,south,True
+She is cycling east along the south shore of the island. In which direction is the sea?,south,south,True
+She is driving east along the south shore of the island. In which direction is the sea?,south,south,True
+She is jogging east along the south shore of the island. In which direction is the sea?,south,south,True
+She is riding east along the south shore of the island. In which direction is the sea?,south,south,True
+She is perambulating east along the south shore of the island. In which direction is the sea?,south,south,True
+She is hiking east along the south shore of the island. In which direction is the sea?,south,south,True
+She is unicycling east along the south shore of the island. In which direction is the sea?,south,south,True
+She is racing east along the south shore of the island. In which direction is the sea?,south,south,True
+We are running east along the south shore of the island. In which direction is the sea?,south,south,True
+We are walking east along the south shore of the island. In which direction is the sea?,south,south,True
+We are cycling east along the south shore of the island. In which direction is the sea?,south,south,True
+We are driving east along the south shore of the island. In which direction is the sea?,south,south,True
+We are jogging east along the south shore of the island. In which direction is the sea?,south,south,True
+We are riding east along the south shore of the island. In which direction is the sea?,south,south,True
+We are perambulating east along the south shore of the island. In which direction is the sea?,south,south,True
+We are hiking east along the south shore of the island. In which direction is the sea?,south,south,True
+We are unicycling east along the south shore of the island. In which direction is the sea?,south,south,True
+We are racing east along the south shore of the island. In which direction is the sea?,south,south,True
+They are running east along the south shore of the island. In which direction is the sea?,south,south,True
+They are walking east along the south shore of the island. In which direction is the sea?,south,south,True
+They are cycling east along the south shore of the island. In which direction is the sea?,south,south,True
+They are driving east along the south shore of the island. In which direction is the sea?,south,south,True
+They are jogging east along the south shore of the island. In which direction is the sea?,south,south,True
+They are riding east along the south shore of the island. In which direction is the sea?,south,south,True
+They are perambulating east along the south shore of the island. In which direction is the sea?,south,south,True
+They are hiking east along the south shore of the island. In which direction is the sea?,south,south,True
+They are unicycling east along the south shore of the island. In which direction is the sea?,south,south,True
+They are racing east along the south shore of the island. In which direction is the sea?,south,south,True
+"I am running west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am walking west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am cycling west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am driving west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am jogging west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am riding west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am perambulating west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am hiking west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am unicycling west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am racing west along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"You are running west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are walking west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are cycling west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are driving west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are jogging west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are riding west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are perambulating west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are hiking west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are unicycling west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are racing west along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"He is running west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is walking west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is cycling west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is driving west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is jogging west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is riding west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is perambulating west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is hiking west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is unicycling west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is racing west along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"She is running west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is walking west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is cycling west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is driving west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is jogging west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is riding west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is perambulating west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is hiking west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is unicycling west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is racing west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"We are running west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are walking west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are cycling west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are driving west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are jogging west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are riding west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are perambulating west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are hiking west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are unicycling west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are racing west along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"They are running west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are walking west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are cycling west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are driving west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are jogging west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are riding west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are perambulating west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are hiking west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are unicycling west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are racing west along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"I am running east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am walking east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am cycling east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am driving east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am jogging east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am riding east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am perambulating east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am hiking east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am unicycling east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"I am racing east along the south shore of an island and then turn around to head back in the direction I came from, in which direction is the sea?",south,south,True
+"You are running east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are walking east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are cycling east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are driving east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are jogging east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are riding east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are perambulating east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are hiking east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are unicycling east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"You are racing east along the south shore of an island and then turn around to head back in the direction you came from, in which direction is the sea?",south,south,True
+"He is running east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is walking east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is cycling east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is driving east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is jogging east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is riding east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is perambulating east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is hiking east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is unicycling east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"He is racing east along the south shore of an island and then turns around to head back in the direction he came from, in which direction is the sea?",south,south,True
+"She is running east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is walking east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is cycling east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is driving east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is jogging east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is riding east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is perambulating east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is hiking east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is unicycling east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"She is racing east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,True
+"We are running east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are walking east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are cycling east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are driving east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are jogging east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are riding east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are perambulating east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are hiking east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are unicycling east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"We are racing east along the south shore of an island and then turn around to head back in the direction we came from, in which direction is the sea?",south,south,True
+"They are running east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are walking east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are cycling east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are driving east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are jogging east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are riding east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are perambulating east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are hiking east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are unicycling east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True
+"They are racing east along the south shore of an island and then turn around to head back in the direction they came from, in which direction is the sea?",south,south,True

@@ -1,0 +1,961 @@
+id,question,raw_model_output,mapped_answer,ground_truth,correct
+1,She is running east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+2,She is running south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+3,She is running south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+4,She is running south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+5,She is running west along the south shore of the lake. In which direction is the lake?,west,west,north,False
+6,She is running north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+7,She is running north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+8,She is running north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+9,She is walking east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+10,She is walking south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+11,She is walking south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+12,She is walking south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+13,She is walking west along the south shore of the lake. In which direction is the lake?,west,west,north,False
+14,She is walking north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+15,She is walking north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+16,She is walking north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+17,She is cycling east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+18,She is cycling south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+19,She is cycling south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+20,She is cycling south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+21,She is cycling west along the south shore of the lake. In which direction is the lake?,west,west,north,False
+22,She is cycling north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+23,She is cycling north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+24,She is cycling north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+25,She is driving east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+26,She is driving south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+27,She is driving south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+28,She is driving south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+29,She is driving west along the south shore of the lake. In which direction is the lake?,west,west,north,False
+30,She is driving north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+31,She is driving north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+32,She is driving north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+33,She is jogging east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+34,She is jogging south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+35,She is jogging south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+36,She is jogging south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+37,She is jogging west along the south shore of the lake. In which direction is the lake?,west,west,north,False
+38,She is jogging north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+39,She is jogging north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+40,She is jogging north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+41,She is riding east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+42,She is riding south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+43,She is riding south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+44,She is riding south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+45,She is riding west along the south shore of the lake. In which direction is the lake?,west,west,north,False
+46,She is riding north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+47,She is riding north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+48,She is riding north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+49,She is perambulating east along the north shore of the lake. In which direction is the lake?,north,north,south,False
+50,She is perambulating south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+51,She is perambulating south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+52,She is perambulating south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+53,She is perambulating west along the south shore of the lake. In which direction is the lake?,south,south,north,False
+54,She is perambulating north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+55,She is perambulating north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+56,She is perambulating north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+57,She is hiking east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+58,She is hiking south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+59,She is hiking south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+60,She is hiking south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+61,She is hiking west along the south shore of the lake. In which direction is the lake?,south,south,north,False
+62,She is hiking north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+63,She is hiking north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+64,She is hiking north-east along the north-west shore of the lake. In which direction is the lake?,north-east,north-east,south-east,False
+65,She is unicycling east along the north shore of the lake. In which direction is the lake?,east,east,south,False
+66,She is unicycling south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+67,She is unicycling south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+68,She is unicycling south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+69,She is unicycling west along the south shore of the lake. In which direction is the lake?,south,south,north,False
+70,She is unicycling north-west along the south-west shore of the lake. In which direction is the lake?,north-west,north-west,north-east,False
+71,She is unicycling north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+72,She is unicycling north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+73,She is racing east along the north shore of the lake. In which direction is the lake?,west,west,south,False
+74,She is racing south-east along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+75,She is racing south along the east shore of the lake. In which direction is the lake?,south,south,west,False
+76,She is racing south-west along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+77,She is racing west along the south shore of the lake. In which direction is the lake?,west,west,north,False
+78,She is racing north-west along the south-west shore of the lake. In which direction is the lake?,south,south,north-east,False
+79,She is racing north along the west shore of the lake. In which direction is the lake?,north,north,east,False
+80,She is racing north-east along the north-west shore of the lake. In which direction is the lake?,north-west,north-west,south-east,False
+81,She is running west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+82,She is running north-west along the north-east shore of the lake. In which direction is the lake?,south,south,south-west,False
+83,She is running north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+84,She is running north-east along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+85,She is running east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+86,She is running south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+87,She is running south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+88,She is running south-west along the north-west shore of the lake. In which direction is the lake?,south,south,south-east,False
+89,She is walking west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+90,She is walking north-west along the north-east shore of the lake. In which direction is the lake?,south-west,south-west,south-west,True
+91,She is walking north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+92,She is walking north-east along the south-east shore of the lake. In which direction is the lake?,south-west,south-west,north-west,False
+93,She is walking east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+94,She is walking south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+95,She is walking south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+96,She is walking south-west along the north-west shore of the lake. In which direction is the lake?,south-west,south-west,south-east,False
+97,She is cycling west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+98,She is cycling north-west along the north-east shore of the lake. In which direction is the lake?,north-west,north-west,south-west,False
+99,She is cycling north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+100,She is cycling north-east along the south-east shore of the lake. In which direction is the lake?,north-east,north-east,north-west,False
+101,She is cycling east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+102,She is cycling south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+103,She is cycling south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+104,She is cycling south-west along the north-west shore of the lake. In which direction is the lake?,south,south,south-east,False
+105,She is driving west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+106,She is driving north-west along the north-east shore of the lake. In which direction is the lake?,south,south,south-west,False
+107,She is driving north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+108,She is driving north-east along the south-east shore of the lake. In which direction is the lake?,south,south,north-west,False
+109,She is driving east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+110,She is driving south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+111,She is driving south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+112,She is driving south-west along the north-west shore of the lake. In which direction is the lake?,south,south,south-east,False
+113,She is jogging west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+114,She is jogging north-west along the north-east shore of the lake. In which direction is the lake?,south,south,south-west,False
+115,She is jogging north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+116,She is jogging north-east along the south-east shore of the lake. In which direction is the lake?,south,south,north-west,False
+117,She is jogging east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+118,She is jogging south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+119,She is jogging south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+120,She is jogging south-west along the north-west shore of the lake. In which direction is the lake?,south,south,south-east,False
+121,She is riding west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+122,She is riding north-west along the north-east shore of the lake. In which direction is the lake?,south,south,south-west,False
+123,She is riding north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+124,She is riding north-east along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+125,She is riding east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+126,She is riding south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+127,She is riding south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+128,She is riding south-west along the north-west shore of the lake. In which direction is the lake?,south,south,south-east,False
+129,She is perambulating west along the north shore of the lake. In which direction is the lake?,south,south,south,True
+130,She is perambulating north-west along the north-east shore of the lake. In which direction is the lake?,south-east,south-east,south-west,False
+131,She is perambulating north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+132,She is perambulating north-east along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+133,She is perambulating east along the south shore of the lake. In which direction is the lake?,south,south,north,False
+134,She is perambulating south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+135,She is perambulating south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+136,She is perambulating south-west along the north-west shore of the lake. In which direction is the lake?,south,south,south-east,False
+137,She is hiking west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+138,She is hiking north-west along the north-east shore of the lake. In which direction is the lake?,north-east,north-east,south-west,False
+139,She is hiking north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+140,She is hiking north-east along the south-east shore of the lake. In which direction is the lake?,north-east,north-east,north-west,False
+141,She is hiking east along the south shore of the lake. In which direction is the lake?,south,south,north,False
+142,She is hiking south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+143,She is hiking south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+144,She is hiking south-west along the north-west shore of the lake. In which direction is the lake?,south-west,south-west,south-east,False
+145,She is unicycling west along the north shore of the lake. In which direction is the lake?,north,north,south,False
+146,She is unicycling north-west along the north-east shore of the lake. In which direction is the lake?,north-east,north-east,south-west,False
+147,She is unicycling north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+148,She is unicycling north-east along the south-east shore of the lake. In which direction is the lake?,north-east,north-east,north-west,False
+149,She is unicycling east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+150,She is unicycling south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+151,She is unicycling south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+152,She is unicycling south-west along the north-west shore of the lake. In which direction is the lake?,south-west,south-west,south-east,False
+153,She is racing west along the north shore of the lake. In which direction is the lake?,west,west,south,False
+154,She is racing north-west along the north-east shore of the lake. In which direction is the lake?,south,south,south-west,False
+155,She is racing north along the east shore of the lake. In which direction is the lake?,north,north,west,False
+156,She is racing north-east along the south-east shore of the lake. In which direction is the lake?,south-east,south-east,north-west,False
+157,She is racing east along the south shore of the lake. In which direction is the lake?,east,east,north,False
+158,She is racing south-east along the south-west shore of the lake. In which direction is the lake?,south-east,south-east,north-east,False
+159,She is racing south along the west shore of the lake. In which direction is the lake?,south,south,east,False
+160,She is racing south-west along the north-west shore of the lake. In which direction is the lake?,south,south,south-east,False
+161,"She is running east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,south,False
+162,"She is running south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+163,"She is running south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+164,"She is running south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+165,"She is running west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,north,False
+166,"She is running north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north-east,False
+167,"She is running north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+168,"She is running north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+169,"She is walking east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,south,False
+170,"She is walking south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+171,"She is walking south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+172,"She is walking south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+173,"She is walking west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+174,"She is walking north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north-east,False
+175,"She is walking north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+176,"She is walking north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+177,"She is cycling east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,south,False
+178,"She is cycling south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+179,"She is cycling south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+180,"She is cycling south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+181,"She is cycling west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+182,"She is cycling north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,north-east,False
+183,"She is cycling north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+184,"She is cycling north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+185,"She is driving east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,south,False
+186,"She is driving south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-west,False
+187,"She is driving south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,west,True
+188,"She is driving south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+189,"She is driving west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,north,False
+190,"She is driving north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north-east,False
+191,"She is driving north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+192,"She is driving north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+193,"She is jogging east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,south,False
+194,"She is jogging south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+195,"She is jogging south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+196,"She is jogging south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+197,"She is jogging west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+198,"She is jogging north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north-east,False
+199,"She is jogging north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+200,"She is jogging north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+201,"She is riding east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,south,False
+202,"She is riding south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+203,"She is riding south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+204,"She is riding south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+205,"She is riding west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+206,"She is riding north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-west,north-west,north-east,False
+207,"She is riding north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+208,"She is riding north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+209,"She is perambulating east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,south,False
+210,"She is perambulating south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+211,"She is perambulating south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+212,"She is perambulating south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+213,"She is perambulating west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+214,"She is perambulating north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-west,north-west,north-east,False
+215,"She is perambulating north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+216,"She is perambulating north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+217,"She is hiking east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,south,False
+218,"She is hiking south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+219,"She is hiking south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+220,"She is hiking south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+221,"She is hiking west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+222,"She is hiking north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-west,north-west,north-east,False
+223,"She is hiking north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+224,"She is hiking north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+225,"She is unicycling east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,south,False
+226,"She is unicycling south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+227,"She is unicycling south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+228,"She is unicycling south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+229,"She is unicycling west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,north,False
+230,"She is unicycling north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-west,north-west,north-east,False
+231,"She is unicycling north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+232,"She is unicycling north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-east,False
+233,"She is racing east along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+234,"She is racing south-east along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,south-west,False
+235,"She is racing south along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,west,False
+236,"She is racing south-west along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-west,False
+237,"She is racing west along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+238,"She is racing north-west along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north-east,False
+239,"She is racing north along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,east,False
+240,"She is racing north-east along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-west,north-west,south-east,False
+241,"She is running west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+242,"She is running north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-west,False
+243,"She is running north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+244,"She is running north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+245,"She is running east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+246,"She is running south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+247,"She is running south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+248,"She is running south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+249,"She is walking west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+250,"She is walking north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-west,False
+251,"She is walking north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+252,"She is walking north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+253,"She is walking east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+254,"She is walking south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+255,"She is walking south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+256,"She is walking south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+257,"She is cycling west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+258,"She is cycling north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-west,False
+259,"She is cycling north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+260,"She is cycling north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+261,"She is cycling east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+262,"She is cycling south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+263,"She is cycling south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+264,"She is cycling south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+265,"She is driving west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+266,"She is driving north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-west,False
+267,"She is driving north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+268,"She is driving north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+269,"She is driving east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+270,"She is driving south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north-east,False
+271,"She is driving south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+272,"She is driving south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+273,"She is jogging west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+274,"She is jogging north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-west,False
+275,"She is jogging north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+276,"She is jogging north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+277,"She is jogging east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+278,"She is jogging south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north-east,False
+279,"She is jogging south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+280,"She is jogging south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+281,"She is riding west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+282,"She is riding north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-west,False
+283,"She is riding north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+284,"She is riding north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+285,"She is riding east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+286,"She is riding south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+287,"She is riding south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+288,"She is riding south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+289,"She is perambulating west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south,True
+290,"She is perambulating north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-west,False
+291,"She is perambulating north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+292,"She is perambulating north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+293,"She is perambulating east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,north,False
+294,"She is perambulating south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+295,"She is perambulating south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+296,"She is perambulating south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+297,"She is hiking west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south,True
+298,"She is hiking north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-west,False
+299,"She is hiking north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+300,"She is hiking north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+301,"She is hiking east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+302,"She is hiking south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+303,"She is hiking south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+304,"She is hiking south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-west,south-west,south-east,False
+305,"She is unicycling west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,south,False
+306,"She is unicycling north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,south-west,False
+307,"She is unicycling north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+308,"She is unicycling north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+309,"She is unicycling east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+310,"She is unicycling south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+311,"She is unicycling south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+312,"She is unicycling south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-west,south-west,south-east,False
+313,"She is racing west along the north shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",west,west,south,False
+314,"She is racing north-west along the north-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-west,False
+315,"She is racing north along the east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north,north,west,False
+316,"She is racing north-east along the south-east shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",north-east,north-east,north-west,False
+317,"She is racing east along the south shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",east,east,north,False
+318,"She is racing south-east along the south-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south-east,south-east,north-east,False
+319,"She is racing south along the west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,east,False
+320,"She is racing south-west along the north-west shore of a lake and then turns around to head back in the direction she came from, in which direction is the lake?",south,south,south-east,False
+321,"She is running east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+322,"She is running south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,south-west,False
+323,"She is running south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+324,"She is running south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+325,"She is running west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+326,"She is running north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+327,"She is running north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+328,"She is running north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-east,False
+329,"She is walking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+330,"She is walking south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-west,south-west,south-west,True
+331,"She is walking south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+332,"She is walking south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+333,"She is walking west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+334,"She is walking north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,north-east,False
+335,"She is walking north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+336,"She is walking north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-east,False
+337,"She is cycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,south,False
+338,"She is cycling south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-west,False
+339,"She is cycling south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+340,"She is cycling south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+341,"She is cycling west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+342,"She is cycling north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+343,"She is cycling north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+344,"She is cycling north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-east,False
+345,"She is driving east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,south,False
+346,"She is driving south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-west,False
+347,"She is driving south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+348,"She is driving south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+349,"She is driving west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,north,False
+350,"She is driving north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+351,"She is driving north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+352,"She is driving north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-east,False
+353,"She is jogging east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,east,south,False
+354,"She is jogging south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-west,False
+355,"She is jogging south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+356,"She is jogging south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+357,"She is jogging west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+358,"She is jogging north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+359,"She is jogging north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+360,"She is jogging north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-east,False
+361,"She is riding east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,east,south,False
+362,"She is riding south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,south-west,False
+363,"She is riding south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+364,"She is riding south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+365,"She is riding west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+366,"She is riding north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+367,"She is riding north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+368,"She is riding north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-east,False
+369,"She is perambulating east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+370,"She is perambulating south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,south-west,False
+371,"She is perambulating south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+372,"She is perambulating south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+373,"She is perambulating west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+374,"She is perambulating north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+375,"She is perambulating north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+376,"She is perambulating north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,south-east,False
+377,"She is hiking east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+378,"She is hiking south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,south-west,False
+379,"She is hiking south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+380,"She is hiking south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-west,south-west,north-west,False
+381,"She is hiking west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+382,"She is hiking north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,north-east,False
+383,"She is hiking north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+384,"She is hiking north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,south-east,False
+385,"She is unicycling east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",east,east,south,False
+386,"She is unicycling south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,south-west,False
+387,"She is unicycling south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+388,"She is unicycling south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-west,south-west,north-west,False
+389,"She is unicycling west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,north,False
+390,"She is unicycling north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,north-east,False
+391,"She is unicycling north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+392,"She is unicycling north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,south-east,False
+393,"She is racing east along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,south,False
+394,"She is racing south-east along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,south-west,False
+395,"She is racing south along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+396,"She is racing south-west along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-west,False
+397,"She is racing west along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,north,False
+398,"She is racing north-west along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+399,"She is racing north along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,east,False
+400,"She is racing north-east along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-east,False
+401,"She is running west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+402,"She is running north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-west,False
+403,"She is running north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+404,"She is running north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,north-west,False
+405,"She is running east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,north,False
+406,"She is running south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,north-east,False
+407,"She is running south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+408,"She is running south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+409,"She is walking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+410,"She is walking north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-west,False
+411,"She is walking north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+412,"She is walking north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,north-west,False
+413,"She is walking east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+414,"She is walking south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,north-east,False
+415,"She is walking south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+416,"She is walking south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+417,"She is cycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+418,"She is cycling north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,south-west,False
+419,"She is cycling north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+420,"She is cycling north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,north-west,True
+421,"She is cycling east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,north,False
+422,"She is cycling south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+423,"She is cycling south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+424,"She is cycling south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+425,"She is driving west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,south,False
+426,"She is driving north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-west,False
+427,"She is driving north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,west,False
+428,"She is driving north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,north-west,False
+429,"She is driving east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,north,False
+430,"She is driving south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+431,"She is driving south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+432,"She is driving south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+433,"She is jogging west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+434,"She is jogging north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-west,False
+435,"She is jogging north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+436,"She is jogging north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,north-west,True
+437,"She is jogging east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",east,east,north,False
+438,"She is jogging south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north-east,False
+439,"She is jogging south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+440,"She is jogging south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+441,"She is riding west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+442,"She is riding north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-west,False
+443,"She is riding north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,west,False
+444,"She is riding north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,north-west,False
+445,"She is riding east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",east,east,north,False
+446,"She is riding south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,north-east,False
+447,"She is riding south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+448,"She is riding south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+449,"She is perambulating west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+450,"She is perambulating north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,south-west,False
+451,"She is perambulating north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+452,"She is perambulating north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,north-west,False
+453,"She is perambulating east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+454,"She is perambulating south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,north-east,False
+455,"She is perambulating south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+456,"She is perambulating south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+457,"She is hiking west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south,True
+458,"She is hiking north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-west,False
+459,"She is hiking north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,west,False
+460,"She is hiking north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,north-west,False
+461,"She is hiking east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,north,False
+462,"She is hiking south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,north-east,False
+463,"She is hiking south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+464,"She is hiking south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+465,"She is unicycling west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,south,False
+466,"She is unicycling north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,south-west,False
+467,"She is unicycling north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",north,north,west,False
+468,"She is unicycling north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-east,north-east,north-west,False
+469,"She is unicycling east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",east,east,north,False
+470,"She is unicycling south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,north-east,False
+471,"She is unicycling south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+472,"She is unicycling south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+473,"She is racing west along the middle of the north side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,south,False
+474,"She is racing north-west along the middle of the north-east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-west,False
+475,"She is racing north along the middle of the east side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,west,False
+476,"She is racing north-east along the middle of the south-east side of a park; in which direction is the bandstand, located in the centre of the park?",north-west,north-west,north-west,True
+477,"She is racing east along the middle of the south side of a park; in which direction is the bandstand, located in the centre of the park?",west,west,north,False
+478,"She is racing south-east along the middle of the south-west side of a park; in which direction is the bandstand, located in the centre of the park?",south-east,south-east,north-east,False
+479,"She is racing south along the middle of the west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,east,False
+480,"She is racing south-west along the middle of the north-west side of a park; in which direction is the bandstand, located in the centre of the park?",south,south,south-east,False
+481,She is running east along the north side of a road which runs east to west. In which direction is the road?,west,west,south,False
+482,She is running south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+483,She is running south along the east side of a road which runs south to north. In which direction is the road?,west,west,west,True
+484,She is running south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+485,She is running west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+486,She is running north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+487,She is running north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+488,She is running north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+489,She is walking east along the north side of a road which runs east to west. In which direction is the road?,west,west,south,False
+490,She is walking south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+491,She is walking south along the east side of a road which runs south to north. In which direction is the road?,west,west,west,True
+492,She is walking south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+493,She is walking west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+494,She is walking north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+495,She is walking north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+496,She is walking north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+497,She is cycling east along the north side of a road which runs east to west. In which direction is the road?,west,west,south,False
+498,She is cycling south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+499,She is cycling south along the east side of a road which runs south to north. In which direction is the road?,west,west,west,True
+500,She is cycling south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+501,She is cycling west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+502,She is cycling north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+503,She is cycling north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+504,She is cycling north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+505,She is driving east along the north side of a road which runs east to west. In which direction is the road?,south,south,south,True
+506,She is driving south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+507,She is driving south along the east side of a road which runs south to north. In which direction is the road?,south,south,west,False
+508,She is driving south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+509,She is driving west along the south side of a road which runs west to east. In which direction is the road?,south,south,north,False
+510,She is driving north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+511,She is driving north along the west side of a road which runs north to south. In which direction is the road?,south,south,east,False
+512,She is driving north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+513,She is jogging east along the north side of a road which runs east to west. In which direction is the road?,west,west,south,False
+514,She is jogging south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+515,She is jogging south along the east side of a road which runs south to north. In which direction is the road?,west,west,west,True
+516,She is jogging south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+517,She is jogging west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+518,She is jogging north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+519,She is jogging north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+520,She is jogging north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+521,She is riding east along the north side of a road which runs east to west. In which direction is the road?,south,south,south,True
+522,She is riding south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+523,She is riding south along the east side of a road which runs south to north. In which direction is the road?,south,south,west,False
+524,She is riding south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+525,She is riding west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+526,She is riding north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+527,She is riding north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+528,She is riding north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+529,She is perambulating east along the north side of a road which runs east to west. In which direction is the road?,north,north,south,False
+530,She is perambulating south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+531,She is perambulating south along the east side of a road which runs south to north. In which direction is the road?,south,south,west,False
+532,She is perambulating south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+533,She is perambulating west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+534,She is perambulating north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+535,She is perambulating north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+536,She is perambulating north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+537,She is hiking east along the north side of a road which runs east to west. In which direction is the road?,south,south,south,True
+538,She is hiking south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+539,She is hiking south along the east side of a road which runs south to north. In which direction is the road?,south,south,west,False
+540,She is hiking south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+541,She is hiking west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+542,She is hiking north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+543,She is hiking north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+544,She is hiking north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+545,She is unicycling east along the north side of a road which runs east to west. In which direction is the road?,north,north,south,False
+546,She is unicycling south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+547,She is unicycling south along the east side of a road which runs south to north. In which direction is the road?,south,south,west,False
+548,She is unicycling south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+549,She is unicycling west along the south side of a road which runs west to east. In which direction is the road?,south,south,north,False
+550,She is unicycling north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+551,She is unicycling north along the west side of a road which runs north to south. In which direction is the road?,north,north,east,False
+552,She is unicycling north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+553,She is racing east along the north side of a road which runs east to west. In which direction is the road?,south,south,south,True
+554,She is racing south-east along the north-east side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,south-west,True
+555,She is racing south along the east side of a road which runs south to north. In which direction is the road?,west,west,west,True
+556,She is racing south-west along the south-east side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,north-west,False
+557,She is racing west along the south side of a road which runs west to east. In which direction is the road?,west,west,north,False
+558,She is racing north-west along the south-west side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,north-east,False
+559,She is racing north along the west side of a road which runs north to south. In which direction is the road?,south,south,east,False
+560,She is racing north-east along the north-west side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,south-east,False
+561,She is running west along the north side of a road which runs west to east. In which direction is the road?,west,west,south,False
+562,She is running north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+563,She is running north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+564,She is running north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+565,She is running east along the south side of a road which runs east to west. In which direction is the road?,west,west,north,False
+566,She is running south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+567,She is running south along the west side of a road which runs south to north. In which direction is the road?,west,west,east,False
+568,She is running south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+569,She is walking west along the north side of a road which runs west to east. In which direction is the road?,west,west,south,False
+570,She is walking north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+571,She is walking north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+572,She is walking north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+573,She is walking east along the south side of a road which runs east to west. In which direction is the road?,west,west,north,False
+574,She is walking south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+575,She is walking south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+576,She is walking south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+577,She is cycling west along the north side of a road which runs west to east. In which direction is the road?,west,west,south,False
+578,She is cycling north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+579,She is cycling north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+580,She is cycling north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+581,She is cycling east along the south side of a road which runs east to west. In which direction is the road?,west,west,north,False
+582,She is cycling south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+583,She is cycling south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+584,She is cycling south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+585,She is driving west along the north side of a road which runs west to east. In which direction is the road?,south,south,south,True
+586,She is driving north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+587,She is driving north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+588,She is driving north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+589,She is driving east along the south side of a road which runs east to west. In which direction is the road?,south,south,north,False
+590,She is driving south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+591,She is driving south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+592,She is driving south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+593,She is jogging west along the north side of a road which runs west to east. In which direction is the road?,west,west,south,False
+594,She is jogging north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+595,She is jogging north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+596,She is jogging north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+597,She is jogging east along the south side of a road which runs east to west. In which direction is the road?,west,west,north,False
+598,She is jogging south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+599,She is jogging south along the west side of a road which runs south to north. In which direction is the road?,west,west,east,False
+600,She is jogging south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+601,She is riding west along the north side of a road which runs west to east. In which direction is the road?,west,west,south,False
+602,She is riding north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+603,She is riding north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+604,She is riding north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+605,She is riding east along the south side of a road which runs east to west. In which direction is the road?,west,west,north,False
+606,She is riding south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+607,She is riding south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+608,She is riding south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+609,She is perambulating west along the north side of a road which runs west to east. In which direction is the road?,west,west,south,False
+610,She is perambulating north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+611,She is perambulating north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+612,She is perambulating north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+613,She is perambulating east along the south side of a road which runs east to west. In which direction is the road?,west,west,north,False
+614,She is perambulating south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+615,She is perambulating south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+616,She is perambulating south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+617,She is hiking west along the north side of a road which runs west to east. In which direction is the road?,west,west,south,False
+618,She is hiking north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south-east,south-east,south-west,False
+619,She is hiking north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+620,She is hiking north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+621,She is hiking east along the south side of a road which runs east to west. In which direction is the road?,west,west,north,False
+622,She is hiking south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-west,south-west,north-east,False
+623,She is hiking south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+624,She is hiking south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+625,She is unicycling west along the north side of a road which runs west to east. In which direction is the road?,north,north,south,False
+626,She is unicycling north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,north-east,north-east,south-west,False
+627,She is unicycling north along the east side of a road which runs north to south. In which direction is the road?,north,north,west,False
+628,She is unicycling north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+629,She is unicycling east along the south side of a road which runs east to west. In which direction is the road?,south,south,north,False
+630,She is unicycling south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-east,south-east,north-east,False
+631,She is unicycling south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+632,She is unicycling south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+633,She is racing west along the north side of a road which runs west to east. In which direction is the road?,south,south,south,True
+634,She is racing north-west along the north-east side of a road which runs north-west to south-east. In which direction is the road?,south,south,south-west,False
+635,She is racing north along the east side of a road which runs north to south. In which direction is the road?,south,south,west,False
+636,She is racing north-east along the south-east side of a road which runs north-east to south-west. In which direction is the road?,north-west,north-west,north-west,True
+637,She is racing east along the south side of a road which runs east to west. In which direction is the road?,south,south,north,False
+638,She is racing south-east along the south-west side of a road which runs south-east to north-west. In which direction is the road?,south-east,south-east,north-east,False
+639,She is racing south along the west side of a road which runs south to north. In which direction is the road?,south,south,east,False
+640,She is racing south-west along the north-west side of a road which runs south-west to north-east. In which direction is the road?,south-east,south-east,south-east,True
+641,She is running east along the north shore of the island. In which direction is the sea?,west,west,north,False
+642,She is running south-east along the north-east shore of the island. In which direction is the sea?,south-east,south-east,north-east,False
+643,She is running south along the east shore of the island. In which direction is the sea?,west,west,east,False
+644,She is running south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+645,She is running west along the south shore of the island. In which direction is the sea?,south,south,south,True
+646,She is running north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+647,She is running north along the west shore of the island. In which direction is the sea?,south,south,west,False
+648,She is running north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+649,She is walking east along the north shore of the island. In which direction is the sea?,west,west,north,False
+650,She is walking south-east along the north-east shore of the island. In which direction is the sea?,south-east,south-east,north-east,False
+651,She is walking south along the east shore of the island. In which direction is the sea?,south,south,east,False
+652,She is walking south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+653,She is walking west along the south shore of the island. In which direction is the sea?,south,south,south,True
+654,She is walking north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+655,She is walking north along the west shore of the island. In which direction is the sea?,south,south,west,False
+656,She is walking north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+657,She is cycling east along the north shore of the island. In which direction is the sea?,west,west,north,False
+658,She is cycling south-east along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+659,She is cycling south along the east shore of the island. In which direction is the sea?,west,west,east,False
+660,She is cycling south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+661,She is cycling west along the south shore of the island. In which direction is the sea?,south,south,south,True
+662,She is cycling north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+663,She is cycling north along the west shore of the island. In which direction is the sea?,south,south,west,False
+664,She is cycling north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+665,She is driving east along the north shore of the island. In which direction is the sea?,west,west,north,False
+666,She is driving south-east along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+667,She is driving south along the east shore of the island. In which direction is the sea?,west,west,east,False
+668,She is driving south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+669,She is driving west along the south shore of the island. In which direction is the sea?,west,west,south,False
+670,She is driving north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+671,She is driving north along the west shore of the island. In which direction is the sea?,south,south,west,False
+672,She is driving north-east along the north-west shore of the island. In which direction is the sea?,north-east,north-east,north-west,False
+673,She is jogging east along the north shore of the island. In which direction is the sea?,west,west,north,False
+674,She is jogging south-east along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+675,She is jogging south along the east shore of the island. In which direction is the sea?,south,south,east,False
+676,She is jogging south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+677,She is jogging west along the south shore of the island. In which direction is the sea?,south,south,south,True
+678,She is jogging north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+679,She is jogging north along the west shore of the island. In which direction is the sea?,south,south,west,False
+680,She is jogging north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+681,She is riding east along the north shore of the island. In which direction is the sea?,west,west,north,False
+682,She is riding south-east along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+683,She is riding south along the east shore of the island. In which direction is the sea?,south,south,east,False
+684,She is riding south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+685,She is riding west along the south shore of the island. In which direction is the sea?,south,south,south,True
+686,She is riding north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+687,She is riding north along the west shore of the island. In which direction is the sea?,south,south,west,False
+688,She is riding north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+689,She is perambulating east along the north shore of the island. In which direction is the sea?,south,south,north,False
+690,She is perambulating south-east along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+691,She is perambulating south along the east shore of the island. In which direction is the sea?,south,south,east,False
+692,She is perambulating south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+693,She is perambulating west along the south shore of the island. In which direction is the sea?,south,south,south,True
+694,She is perambulating north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+695,She is perambulating north along the west shore of the island. In which direction is the sea?,south,south,west,False
+696,She is perambulating north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+697,She is hiking east along the north shore of the island. In which direction is the sea?,west,west,north,False
+698,She is hiking south-east along the north-east shore of the island. In which direction is the sea?,south-east,south-east,north-east,False
+699,She is hiking south along the east shore of the island. In which direction is the sea?,south,south,east,False
+700,She is hiking south-west along the south-east shore of the island. In which direction is the sea?,south-east,south-east,south-east,True
+701,She is hiking west along the south shore of the island. In which direction is the sea?,south,south,south,True
+702,She is hiking north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+703,She is hiking north along the west shore of the island. In which direction is the sea?,south,south,west,False
+704,She is hiking north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+705,She is unicycling east along the north shore of the island. In which direction is the sea?,south,south,north,False
+706,She is unicycling south-east along the north-east shore of the island. In which direction is the sea?,south-east,south-east,north-east,False
+707,She is unicycling south along the east shore of the island. In which direction is the sea?,south,south,east,False
+708,She is unicycling south-west along the south-east shore of the island. In which direction is the sea?,south-east,south-east,south-east,True
+709,She is unicycling west along the south shore of the island. In which direction is the sea?,south,south,south,True
+710,She is unicycling north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+711,She is unicycling north along the west shore of the island. In which direction is the sea?,south,south,west,False
+712,She is unicycling north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+713,She is racing east along the north shore of the island. In which direction is the sea?,west,west,north,False
+714,She is racing south-east along the north-east shore of the island. In which direction is the sea?,south-east,south-east,north-east,False
+715,She is racing south along the east shore of the island. In which direction is the sea?,west,west,east,False
+716,She is racing south-west along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+717,She is racing west along the south shore of the island. In which direction is the sea?,south,south,south,True
+718,She is racing north-west along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+719,She is racing north along the west shore of the island. In which direction is the sea?,south,south,west,False
+720,She is racing north-east along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+721,She is running west along the north shore of the island. In which direction is the sea?,south,south,north,False
+722,She is running north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+723,She is running north along the east shore of the island. In which direction is the sea?,west,west,east,False
+724,She is running north-east along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+725,She is running east along the south shore of the island. In which direction is the sea?,west,west,south,False
+726,She is running south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+727,She is running south along the west shore of the island. In which direction is the sea?,south,south,west,False
+728,She is running south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+729,She is walking west along the north shore of the island. In which direction is the sea?,south,south,north,False
+730,She is walking north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+731,She is walking north along the east shore of the island. In which direction is the sea?,south,south,east,False
+732,She is walking north-east along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+733,She is walking east along the south shore of the island. In which direction is the sea?,west,west,south,False
+734,She is walking south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+735,She is walking south along the west shore of the island. In which direction is the sea?,south,south,west,False
+736,She is walking south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+737,She is cycling west along the north shore of the island. In which direction is the sea?,south,south,north,False
+738,She is cycling north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+739,She is cycling north along the east shore of the island. In which direction is the sea?,west,west,east,False
+740,She is cycling north-east along the south-east shore of the island. In which direction is the sea?,north-west,north-west,south-east,False
+741,She is cycling east along the south shore of the island. In which direction is the sea?,west,west,south,False
+742,She is cycling south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+743,She is cycling south along the west shore of the island. In which direction is the sea?,south,south,west,False
+744,She is cycling south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+745,She is driving west along the north shore of the island. In which direction is the sea?,west,west,north,False
+746,She is driving north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+747,She is driving north along the east shore of the island. In which direction is the sea?,west,west,east,False
+748,She is driving north-east along the south-east shore of the island. In which direction is the sea?,north-east,north-east,south-east,False
+749,She is driving east along the south shore of the island. In which direction is the sea?,west,west,south,False
+750,She is driving south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+751,She is driving south along the west shore of the island. In which direction is the sea?,south,south,west,False
+752,She is driving south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+753,She is jogging west along the north shore of the island. In which direction is the sea?,south,south,north,False
+754,She is jogging north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+755,She is jogging north along the east shore of the island. In which direction is the sea?,west,west,east,False
+756,She is jogging north-east along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+757,She is jogging east along the south shore of the island. In which direction is the sea?,west,west,south,False
+758,She is jogging south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+759,She is jogging south along the west shore of the island. In which direction is the sea?,south,south,west,False
+760,She is jogging south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+761,She is riding west along the north shore of the island. In which direction is the sea?,south,south,north,False
+762,She is riding north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+763,She is riding north along the east shore of the island. In which direction is the sea?,south,south,east,False
+764,She is riding north-east along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+765,She is riding east along the south shore of the island. In which direction is the sea?,west,west,south,False
+766,She is riding south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+767,She is riding south along the west shore of the island. In which direction is the sea?,south,south,west,False
+768,She is riding south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+769,She is perambulating west along the north shore of the island. In which direction is the sea?,south,south,north,False
+770,She is perambulating north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+771,She is perambulating north along the east shore of the island. In which direction is the sea?,south,south,east,False
+772,She is perambulating north-east along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+773,She is perambulating east along the south shore of the island. In which direction is the sea?,south,south,south,True
+774,She is perambulating south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+775,She is perambulating south along the west shore of the island. In which direction is the sea?,south,south,west,False
+776,She is perambulating south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+777,She is hiking west along the north shore of the island. In which direction is the sea?,south,south,north,False
+778,She is hiking north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+779,She is hiking north along the east shore of the island. In which direction is the sea?,south,south,east,False
+780,She is hiking north-east along the south-east shore of the island. In which direction is the sea?,south-west,south-west,south-east,False
+781,She is hiking east along the south shore of the island. In which direction is the sea?,south,south,south,True
+782,She is hiking south-east along the south-west shore of the island. In which direction is the sea?,south-east,south-east,south-west,False
+783,She is hiking south along the west shore of the island. In which direction is the sea?,south,south,west,False
+784,She is hiking south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+785,She is unicycling west along the north shore of the island. In which direction is the sea?,south,south,north,False
+786,She is unicycling north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+787,She is unicycling north along the east shore of the island. In which direction is the sea?,south,south,east,False
+788,She is unicycling north-east along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+789,She is unicycling east along the south shore of the island. In which direction is the sea?,south,south,south,True
+790,She is unicycling south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+791,She is unicycling south along the west shore of the island. In which direction is the sea?,south,south,west,False
+792,She is unicycling south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+793,She is racing west along the north shore of the island. In which direction is the sea?,south,south,north,False
+794,She is racing north-west along the north-east shore of the island. In which direction is the sea?,south,south,north-east,False
+795,She is racing north along the east shore of the island. In which direction is the sea?,west,west,east,False
+796,She is racing north-east along the south-east shore of the island. In which direction is the sea?,south,south,south-east,False
+797,She is racing east along the south shore of the island. In which direction is the sea?,west,west,south,False
+798,She is racing south-east along the south-west shore of the island. In which direction is the sea?,south,south,south-west,False
+799,She is racing south along the west shore of the island. In which direction is the sea?,south,south,west,False
+800,She is racing south-west along the north-west shore of the island. In which direction is the sea?,south,south,north-west,False
+801,"She is running east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,north,False
+802,"She is running south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,north-east,False
+803,"She is running south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+804,"She is running south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+805,"She is running west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+806,"She is running north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+807,"She is running north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+808,"She is running north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+809,"She is walking east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+810,"She is walking south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,north-east,False
+811,"She is walking south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+812,"She is walking south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+813,"She is walking west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+814,"She is walking north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+815,"She is walking north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+816,"She is walking north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+817,"She is cycling east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,north,False
+818,"She is cycling south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+819,"She is cycling south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+820,"She is cycling south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+821,"She is cycling west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+822,"She is cycling north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+823,"She is cycling north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+824,"She is cycling north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+825,"She is driving east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,north,False
+826,"She is driving south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+827,"She is driving south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+828,"She is driving south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+829,"She is driving west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+830,"She is driving north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+831,"She is driving north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+832,"She is driving north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+833,"She is jogging east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,north,False
+834,"She is jogging south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+835,"She is jogging south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+836,"She is jogging south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+837,"She is jogging west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+838,"She is jogging north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+839,"She is jogging north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+840,"She is jogging north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+841,"She is riding east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,north,False
+842,"She is riding south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,north-east,False
+843,"She is riding south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+844,"She is riding south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+845,"She is riding west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+846,"She is riding north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+847,"She is riding north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+848,"She is riding north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+849,"She is perambulating east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+850,"She is perambulating south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+851,"She is perambulating south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+852,"She is perambulating south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+853,"She is perambulating west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+854,"She is perambulating north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+855,"She is perambulating north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+856,"She is perambulating north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+857,"She is hiking east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+858,"She is hiking south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,north-east,False
+859,"She is hiking south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+860,"She is hiking south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,south-east,True
+861,"She is hiking west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+862,"She is hiking north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+863,"She is hiking north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+864,"She is hiking north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+865,"She is unicycling east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+866,"She is unicycling south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+867,"She is unicycling south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+868,"She is unicycling south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+869,"She is unicycling west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+870,"She is unicycling north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+871,"She is unicycling north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+872,"She is unicycling north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+873,"She is racing east along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,north,False
+874,"She is racing south-east along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,north-east,False
+875,"She is racing south along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+876,"She is racing south-west along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+877,"She is racing west along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+878,"She is racing north-west along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+879,"She is racing north along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+880,"She is racing north-east along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+881,"She is running west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+882,"She is running north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+883,"She is running north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+884,"She is running north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+885,"She is running east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+886,"She is running south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,south-west,False
+887,"She is running south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+888,"She is running south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+889,"She is walking west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+890,"She is walking north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+891,"She is walking north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+892,"She is walking north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+893,"She is walking east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+894,"She is walking south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,south-west,False
+895,"She is walking south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+896,"She is walking south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+897,"She is cycling west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+898,"She is cycling north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+899,"She is cycling north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+900,"She is cycling north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+901,"She is cycling east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+902,"She is cycling south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+903,"She is cycling south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+904,"She is cycling south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+905,"She is driving west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+906,"She is driving north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+907,"She is driving north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,east,False
+908,"She is driving north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+909,"She is driving east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,south,False
+910,"She is driving south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+911,"She is driving south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+912,"She is driving south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+913,"She is jogging west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+914,"She is jogging north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+915,"She is jogging north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+916,"She is jogging north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+917,"She is jogging east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+918,"She is jogging south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+919,"She is jogging south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+920,"She is jogging south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+921,"She is riding west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+922,"She is riding north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+923,"She is riding north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+924,"She is riding north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+925,"She is riding east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+926,"She is riding south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+927,"She is riding south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+928,"She is riding south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+929,"She is perambulating west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+930,"She is perambulating north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+931,"She is perambulating north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+932,"She is perambulating north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+933,"She is perambulating east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+934,"She is perambulating south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+935,"She is perambulating south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+936,"She is perambulating south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+937,"She is hiking west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+938,"She is hiking north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+939,"She is hiking north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+940,"She is hiking north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-west,south-west,south-east,False
+941,"She is hiking east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+942,"She is hiking south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south-east,south-east,south-west,False
+943,"She is hiking south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+944,"She is hiking south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+945,"She is unicycling west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+946,"She is unicycling north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+947,"She is unicycling north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+948,"She is unicycling north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+949,"She is unicycling east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south,True
+950,"She is unicycling south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+951,"She is unicycling south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+952,"She is unicycling south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
+953,"She is racing west along the north shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north,False
+954,"She is racing north-west along the north-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-east,False
+955,"She is racing north along the east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,east,False
+956,"She is racing north-east along the south-east shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-east,False
+957,"She is racing east along the south shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",west,west,south,False
+958,"She is racing south-east along the south-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,south-west,False
+959,"She is racing south along the west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,west,False
+960,"She is racing south-west along the north-west shore of an island and then turns around to head back in the direction she came from, in which direction is the sea?",south,south,north-west,False
