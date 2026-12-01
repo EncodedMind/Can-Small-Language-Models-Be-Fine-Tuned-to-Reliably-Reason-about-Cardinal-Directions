@@ -6,11 +6,12 @@ import re
 # --- Configuration ---
 EXPERIMENT_ID = "10"
 
-questions_file = "../COSIT benchmark/questions.jsonl"
-answers_file = "../COSIT benchmark/answers.jsonl"
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+questions_file = os.path.join(SCRIPT_DIR, "..", "..", "COSIT benchmark", "questions.jsonl")
+answers_file = os.path.join(SCRIPT_DIR, "..", "..", "COSIT benchmark", "answers.jsonl")
 
 # Output paths dynamically generated
-output_dir = f"./{EXPERIMENT_ID}"
+output_dir = SCRIPT_DIR
 train_file = os.path.join(output_dir, f"train_{EXPERIMENT_ID}.json")
 eval_file = os.path.join(output_dir, f"evaluate_{EXPERIMENT_ID}.json")
 
