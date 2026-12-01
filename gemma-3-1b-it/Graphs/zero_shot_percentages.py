@@ -3,7 +3,7 @@ import re
 import pandas as pd
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-ZS_DIR = os.path.join(BASE_DIR, "Zero-Shot") if os.path.isdir(os.path.join(BASE_DIR, "Zero-Shot")) else BASE_DIR
+ZS_DIR = os.path.abspath(os.path.join(BASE_DIR, "..", "Results", "Zero-Shot"))
 
 FILES = [
     ("1 (All)", "zero_shot_1.csv"),
