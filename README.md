@@ -2,7 +2,7 @@
 
 Official code, datasets, and evaluation results for the paper **"Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?"** by Dimitrios Andreakis, Robert E. Blackwell, Anthony G. Cohn, and Manolis Koubarakis.
 
-[![arXiv](https://img.shields.io/badge/arXiv-2612.XXXXX-b31b1b.svg)](https://arxiv.org/abs/2612.XXXXX)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.41807-b31b1b.svg)](https://arxiv.org/abs/2611.41807)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## Repository Structure
@@ -63,7 +63,7 @@ Official code, datasets, and evaluation results for the paper **"Can Small Langu
 @article{andreakis2026cardinal,
   title   = {Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?},
   author  = {Andreakis, Dimitrios and Blackwell, Robert E. and Cohn, Anthony G. and Koubarakis, Manolis},
-  journal = {arXiv preprint arXiv:2612.XXXXX},
+  journal = {arXiv preprint arXiv:2611.41807},
   year    = {2026}
 }
 ```
